@@ -1,6 +1,6 @@
 Name: 		pbsweb-butf
 Version:	0.9
-Release:	12
+Release:	13
 Summary: 	PBSWeb
 License:	GPL 
 Group:		Monitoring 
@@ -29,8 +29,8 @@ use of HTML forms.
 
 %prep 
 %setup
-%patch0 -p0 
-%patch1 -p0 
+%patch 0 -p0 
+%patch 1 -p0 
 cp %{SOURCE1} .
 
 %build
